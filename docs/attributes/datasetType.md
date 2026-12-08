@@ -3,9 +3,9 @@ title: datasetType
 parent: Attributes
 datatable: true
 layout: page
-nav_order: 29
+nav_order: 30
 permalink: docs/attributes/datasetType.html
-date: 2026-11-06
+date: 2026-12-08
 ---
 {% assign mydata=site.data.csv.attributes.datasetType %}
 {% include content/datasetType.md %}

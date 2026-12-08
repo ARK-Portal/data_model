@@ -3,9 +3,9 @@ title: heightUnits
 parent: Attributes
 datatable: true
 layout: page
-nav_order: 43
+nav_order: 44
 permalink: docs/attributes/heightUnits.html
-date: 2026-11-06
+date: 2026-12-08
 ---
 {% assign mydata=site.data.csv.attributes.heightUnits %}
 {% include content/heightUnits.md %}

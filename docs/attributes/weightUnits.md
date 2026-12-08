@@ -3,9 +3,9 @@ title: weightUnits
 parent: Attributes
 datatable: true
 layout: page
-nav_order: 107
+nav_order: 109
 permalink: docs/attributes/weightUnits.html
-date: 2026-11-06
+date: 2026-12-08
 ---
 {% assign mydata=site.data.csv.attributes.weightUnits %}
 {% include content/weightUnits.md %}

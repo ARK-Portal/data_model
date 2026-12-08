@@ -3,8 +3,8 @@ title: DOID
 parent: Attributes
 datatable: true
 layout: page
-nav_order: 36
+nav_order: 37
 permalink: docs/attributes/DOID.html
-date: 2026-11-06
+date: 2026-12-08
 ---
 {% include content/DOID.md %}

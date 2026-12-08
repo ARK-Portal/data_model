@@ -3,9 +3,9 @@ title: RObjectClass
 parent: Attributes
 datatable: true
 layout: page
-nav_order: 78
+nav_order: 79
 permalink: docs/attributes/RObjectClass.html
-date: 2026-11-06
+date: 2026-12-08
 ---
 {% assign mydata=site.data.csv.attributes.RObjectClass %}
 {% include content/RObjectClass.md %}

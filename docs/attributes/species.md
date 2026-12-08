@@ -3,9 +3,9 @@ title: species
 parent: Attributes
 datatable: true
 layout: page
-nav_order: 89
+nav_order: 90
 permalink: docs/attributes/species.html
-date: 2026-11-06
+date: 2026-12-08
 ---
 {% assign mydata=site.data.csv.attributes.species %}
 {% include content/species.md %}

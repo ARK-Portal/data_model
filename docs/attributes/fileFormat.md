@@ -3,9 +3,9 @@ title: fileFormat
 parent: Attributes
 datatable: true
 layout: page
-nav_order: 40
+nav_order: 41
 permalink: docs/attributes/fileFormat.html
-date: 2026-11-06
+date: 2026-12-08
 ---
 {% assign mydata=site.data.csv.attributes.fileFormat %}
 {% include content/fileFormat.md %}

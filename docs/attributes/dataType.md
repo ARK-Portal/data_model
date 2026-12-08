@@ -3,9 +3,9 @@ title: dataType
 parent: Attributes
 datatable: true
 layout: page
-nav_order: 31
+nav_order: 32
 permalink: docs/attributes/dataType.html
-date: 2026-11-06
+date: 2026-12-08
 ---
 {% assign mydata=site.data.csv.attributes.dataType %}
 {% include content/dataType.md %}

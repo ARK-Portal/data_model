@@ -3,9 +3,9 @@ title: comorbidities
 parent: Attributes
 datatable: true
 layout: page
-nav_order: 23
+nav_order: 24
 permalink: docs/attributes/comorbidities.html
-date: 2026-11-06
+date: 2026-12-08
 ---
 {% assign mydata=site.data.csv.attributes.comorbidities %}
 {% include content/comorbidities.md %}

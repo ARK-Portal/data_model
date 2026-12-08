@@ -3,9 +3,9 @@ title: project
 parent: Attributes
 datatable: true
 layout: page
-nav_order: 70
+nav_order: 71
 permalink: docs/attributes/project.html
-date: 2026-11-06
+date: 2026-12-08
 ---
 {% assign mydata=site.data.csv.attributes.project %}
 {% include content/project.md %}

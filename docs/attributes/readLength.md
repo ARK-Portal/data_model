@@ -3,8 +3,8 @@ title: readLength
 parent: Attributes
 datatable: true
 layout: page
-nav_order: 76
+nav_order: 77
 permalink: docs/attributes/readLength.html
-date: 2026-11-06
+date: 2026-12-08
 ---
 {% include content/readLength.md %}

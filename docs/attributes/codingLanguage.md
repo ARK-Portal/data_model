@@ -3,9 +3,9 @@ title: codingLanguage
 parent: Attributes
 datatable: true
 layout: page
-nav_order: 22
+nav_order: 23
 permalink: docs/attributes/codingLanguage.html
-date: 2026-11-06
+date: 2026-12-08
 ---
 {% assign mydata=site.data.csv.attributes.codingLanguage %}
 {% include content/codingLanguage.md %}

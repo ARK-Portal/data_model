@@ -3,9 +3,9 @@ title: vitiligoPattern
 parent: Attributes
 datatable: true
 layout: page
-nav_order: 104
+nav_order: 106
 permalink: docs/attributes/vitiligoPattern.html
-date: 2026-11-06
+date: 2026-12-08
 ---
 {% assign mydata=site.data.csv.attributes.vitiligoPattern %}
 {% include content/vitiligoPattern.md %}
