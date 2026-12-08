@@ -1,0 +1,53 @@
+{
+  "$id": "http://example.com/IFAAssayMetadataTemplate",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "description": "A template outlining metadata to be collected for each data collection batch in an IFA dataset",
+  "properties": {
+    "assay": {
+      "description": "The technology used to generate the data in this file. For multimodal datasets with concomitant profiling of biospecimen select all assays that apply. e.g., the GEX files from a CITE-seq experiment should be labeled with both 'scRNASeq' and 'CITESeq'.",
+      "enum": [
+        "ELISA",
+        "indirect immunofluorescence assay",
+        "multiplexed immunoassay"
+      ],
+      "title": "assay"
+    },
+    "biospecimenID": {
+      "description": "A unique identifier assigned to specimens collected from study participants. For multi-specimen data files provide all IDs in a comma-separated list.",
+      "items": {
+        "type": "string"
+      },
+      "title": "biospecimenID",
+      "type": "array"
+    },
+    "dataCollectionBatch": {
+      "description": "A label indicating batching that occurs during data collection, e.g., collecting data across multiple days.",
+      "title": "dataCollectionBatch",
+      "type": "string"
+    },
+    "platform": {
+      "description": "The specific version (manufacturer, model, etc.) of a technology that is used to carry out a laboratory or computational experiment. Specify where applicable for experimental data files, else enter 'none'. In most cases only a single label is expected, however multiple selections can be provided in comma-delimited list where applicable e.g., for 10x Genomics fastq files please specify both the 10x instrument and the sequencing platform.",
+      "enum": [
+        "BioPlex 2200",
+        "QUANTA-Lyser 3000",
+        "Siemens Dade Behring BN II Nephelometer",
+        "Tecan Infinite 200 PRO",
+        "Tecan Spark"
+      ],
+      "title": "platform"
+    },
+    "target": {
+      "description": "The name of the target molecule, protein, or macromolecular complex profiled in a immunoassay. May also be the name of the immunoprofiling test in the case of IFA experiments.",
+      "title": "target",
+      "type": "string"
+    }
+  },
+  "required": [
+    "assay",
+    "biospecimenID",
+    "platform",
+    "target"
+  ],
+  "title": "IFAAssayMetadataTemplate",
+  "type": "object"
+}

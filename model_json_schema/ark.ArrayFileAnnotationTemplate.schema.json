@@ -1,0 +1,95 @@
+{
+  "$id": "http://example.com/ArrayFileAnnotationTemplate",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "description": "A template outlining metadata to be provided by contributors that is applied as a preliminary set of annotations to array dataset files.",
+  "properties": {
+    "chipID": {
+      "description": "An identifier, unique within a dataset, used to label a chip (i.e. array) used for sample profiling. For aggregated data files please specify all corresponding chipIDs with a comma-delimited list.",
+      "items": {
+        "type": "string"
+      },
+      "title": "chipID",
+      "type": "array"
+    },
+    "dataLevel": {
+      "description": "Level of data processing applied to file. Levels refer to pre-defined standards of processing for the given assay.",
+      "enum": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "Not Applicable",
+        "unknown"
+      ],
+      "title": "dataLevel"
+    },
+    "fileFormat": {
+      "description": "Standard file format name or file extension",
+      "enum": [
+        "bai",
+        "bam",
+        "bed",
+        "bim",
+        "csv",
+        "czi",
+        "docx",
+        "dose",
+        "erate",
+        "fam",
+        "fastq",
+        "fcs",
+        "geojson",
+        "h5",
+        "h5ad",
+        "html",
+        "info",
+        "mcd",
+        "mtx",
+        "parquet",
+        "pdf",
+        "py",
+        "rds",
+        "rec",
+        "svs",
+        "tbi",
+        "tgz",
+        "tsv",
+        "txt",
+        "vcf",
+        "xls",
+        "xlsx",
+        "zip"
+      ],
+      "title": "fileFormat"
+    },
+    "resourceType": {
+      "description": "High-level classification of the file content",
+      "enum": [
+        "code",
+        "experimental data",
+        "figure",
+        "metadata"
+      ],
+      "title": "resourceType"
+    },
+    "specimenModality": {
+      "description": "Label assigned to experimental data files indicating whether the data contained corresponds to a single or multiple biospecimens",
+      "enum": [
+        "multispecimen",
+        "single specimen",
+        "unknown"
+      ],
+      "title": "specimenModality"
+    }
+  },
+  "required": [
+    "chipID",
+    "dataLevel",
+    "fileFormat",
+    "resourceType",
+    "specimenModality"
+  ],
+  "title": "ArrayFileAnnotationTemplate",
+  "type": "object"
+}
